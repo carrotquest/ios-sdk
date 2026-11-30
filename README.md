@@ -3,7 +3,7 @@ description: "SDK Carrot quest для iOS: установка через CocoaPo
 ---
 # Carrot quest для iOS
 
-![Текущая версия SDK Carrot quest для iOS](https://img.shields.io/static/v1?label=Version&message=3.5.1&color=brightgreen)[![Совместимость с Swift Package Manager](https://img.shields.io/badge/SwiftPM-compatible-brightgreen.svg)](https://swift.org/package-manager/)
+![Текущая версия SDK Carrot quest для iOS](https://img.shields.io/static/v1?label=Version&message=3.6.0&color=brightgreen)[![Совместимость с Swift Package Manager](https://img.shields.io/badge/SwiftPM-compatible-brightgreen.svg)](https://swift.org/package-manager/)
 
 ## Содержание
 
@@ -269,6 +269,16 @@ Carrot.shared.getUnreadConversationsCount { count in
 Carrot.shared.getUnreadMessagesCount { count in
     print("Carrotquest SDK messages count: \(count)")
 }
+```
+
+Диалоги-тикеты в эти счётчики не входят.
+
+#### Голосовые сообщения
+Если голосовые сообщения включены в настройках мессенджера, добавьте в `Info.plist` вашего приложения ключ `NSMicrophoneUsageDescription`. Без него кнопка записи голосового не работает.
+
+```xml
+<key>NSMicrophoneUsageDescription</key>
+<string>Доступ к микрофону нужен для записи голосовых сообщений</string>
 ```
 
 #### Отслеживание отображения UI SDK
