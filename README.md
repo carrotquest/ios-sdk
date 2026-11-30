@@ -4,7 +4,7 @@ description: "Dashly SDK for iOS: installation via CocoaPods or Swift Package Ma
 
 # Dashly for iOS
 
-![Current Dashly SDK for iOS version](https://img.shields.io/static/v1?label=Version&message=3.5.1&color=brightgreen)[![Swift Package Manager compatible](https://img.shields.io/badge/SwiftPM-compatible-brightgreen.svg)](https://swift.org/package-manager/)
+![Current Dashly SDK for iOS version](https://img.shields.io/static/v1?label=Version&message=3.6.0&color=brightgreen)[![Swift Package Manager compatible](https://img.shields.io/badge/SwiftPM-compatible-brightgreen.svg)](https://swift.org/package-manager/)
 
 
 ## Table of Contents
@@ -271,6 +271,16 @@ and for the number of unread messages:
 Dashly.shared.getUnreadMessagesCount { count in
     print("Dashly SDK messages count: \(count)")
 }
+```
+
+Ticket conversations are not included in these counters.
+
+#### Voice messages
+If voice messages are enabled in the messenger settings, add the `NSMicrophoneUsageDescription` key to your app's `Info.plist`. Without it, the voice record button does not work.
+
+```xml
+<key>NSMicrophoneUsageDescription</key>
+<string>Microphone access is needed to record voice messages</string>
 ```
 
 #### Tracking SDK UI Visibility
