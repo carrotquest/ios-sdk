@@ -3,7 +3,7 @@ description: "SDK Carrot quest для iOS: установка через CocoaPo
 ---
 # Carrot quest для iOS
 
-![Текущая версия SDK Carrot quest для iOS](https://img.shields.io/static/v1?label=Version&message=3.6.0&color=brightgreen)[![Совместимость с Swift Package Manager](https://img.shields.io/badge/SwiftPM-compatible-brightgreen.svg)](https://swift.org/package-manager/)
+![Текущая версия SDK Carrot quest для iOS](https://img.shields.io/static/v1?label=Version&message=3.6.1&color=brightgreen)[![Совместимость с Swift Package Manager](https://img.shields.io/badge/SwiftPM-compatible-brightgreen.svg)](https://swift.org/package-manager/)
 
 ## Содержание
 
@@ -41,9 +41,12 @@ description: "SDK Carrot quest для iOS: установка через CocoaPo
 
 ## Установка
 
-На данный момент Carrot quest для iOS можно установить с помощью CocoaPods и Swift Package Manager.
+Carrot quest для iOS устанавливается через Swift Package Manager. В CocoaPods доступны версии до 3.6.0 включительно.
 
 ## CocoaPods
+
+> В CocoaPods доступны версии до 3.6.0 включительно. Новые версии выходят только в Swift Package Manager.
+
 Добавьте следующую строчку в Podfile:
 ```swift
 pod 'CarrotquestSDK'
